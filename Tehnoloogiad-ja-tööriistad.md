@@ -1,10 +1,11 @@
 ## Tehnoloogiad
 * PostgreSQL
-* Java
+* Spring Boot (Java) + Hibernate
 * HTML
 * JavaScript
-* CSS
+* Bootstrap CSS
 
 ## Tööriistad
-* Testkeskkonnaks _Heroku?_
-* 
+* Testkeskkonnaks Heroku
+* IntelliJ
+* SourceTree
