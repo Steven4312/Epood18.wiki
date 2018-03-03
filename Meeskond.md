@@ -2,9 +2,13 @@ Projekti meeskonna liikmed:
 * Steven Leego
 * Mariana Urvik
 
-Eesmärk on jagada ülesanded selliselt, et mõlemad projektiliikmed saaksid kogemuse nii front-endi kui ka back-endi arendamisel. 
+Eesmärk on jagada ülesanded selliselt, et mõlemad projektiliikmed saaksid kogemuse nii front-endi kui ka back-endi arendamisel.
+ 
 _Projektijuht?_
+
 Ülesanded jaotatakse võrdselt, võttes arvesse mõlema liikme soove ja ka oskusi.
+
 Vaikimisi on planeeritud panustada projekti 6 koolivälist tundi nädalas. Liikmetel on vabadus panustada ka rohkem või vähem - eesmärk on saada oma ülesanded etapi tähtajaks tehtud. Mõlema liikme ülesanne on hoida silma peal teisel liikmel, et vältida töö tegemata jätmist.
+
 Arendamine toimub iseseisvalt. Ühised arendamised toimuvad vastavalt vajadusele või liikmete soovidele kokkulepitud aegadel.
 
