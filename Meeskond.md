@@ -8,7 +8,7 @@ Projektijuhiks on Steven, aga mõlemad projektiliikmed vastutavad oma tööde õ
 
 Ülesanded jaotatakse võrdselt, võttes arvesse mõlema liikme soove ja ka oskusi.
 
-Vaikimisi on planeeritud panustada projekti 6 koolivälist tundi nädalas. Liikmetel on vabadus panustada ka rohkem või vähem - eesmärk on saada oma ülesanded etapi tähtajaks tehtud. Mõlema liikme ülesanne on hoida silma peal teisel liikmel, et vältida töö tegemata jätmist.
+Vaikimisi on planeeritud panustada projekti 6 koolivälist tundi nädalas. Liikmetel on vabadus panustada ka rohkem või vähem - eesmärk on saada oma ülesanded etapi tähtajaks tehtud. Tiimi liikmel on kirjutamata reegel hoida silma peal teisel liikmel, et vältida töö tegemata jätmist.
 
 Arendamine toimub iseseisvalt. Ühised arendamised toimuvad vastavalt vajadusele või liikmete soovidele kokkulepitud aegadel.
 
