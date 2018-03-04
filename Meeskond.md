@@ -2,9 +2,9 @@ Projekti meeskonna liikmed:
 * Steven Leego
 * Mariana Urvik
 
-Eesmärk on jagada ülesanded selliselt, et mõlemad projektiliikmed saaksid kogemuse nii front-endi kui ka back-endi arendamisel.
+Eesmärk on jagada ülesanded selliselt, et mõlemad projektiliikmed saaksid kogemuse nii front-endi kui ka back-endi arendamisel. Andmebaasi liidestamine ning haldamine on esmalt Steveni ülesandeks, vajadusel ülesanded jagatakse.
  
-_Projektijuht?_
+Projektijuhiks on Steven, aga mõlemad projektiliikmed vastutavad oma tööde õigeaegse valmimise eest.
 
 Ülesanded jaotatakse võrdselt, võttes arvesse mõlema liikme soove ja ka oskusi.
 
