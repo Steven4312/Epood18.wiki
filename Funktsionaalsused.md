@@ -1,3 +1,8 @@
+## Etapp 3
+1. Google maps
+1. Google login
+
+## Etapp 2
 Tehtud tööd:
 1. Rakenduse ülesseadmine testkeskkonda (https://desolate-springs-61865.herokuapp.com/) (5p)
 1. Interaktiivne ehk rakendusesisene abiinfo - (Vormi täitmisel annab lisainfot)
