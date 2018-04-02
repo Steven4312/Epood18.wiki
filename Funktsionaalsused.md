@@ -1,6 +1,7 @@
 ## Etapp 3
 1. Google maps
-1. Google login
+1. Autentimine läbi Google
+1. Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (natuke veel bugine)
 
 ## Etapp 2
 Tehtud tööd:
