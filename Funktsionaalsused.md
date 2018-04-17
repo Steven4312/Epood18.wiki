@@ -1,3 +1,7 @@
+## Etapp 4
+1. Võrguühenduseta kasutatavus töötab
+2. AJAXi kasutus (natuke veel bugine)
+
 ## Etapp 3
 1. Google maps
 1. Autentimine läbi Google
