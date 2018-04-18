@@ -1,6 +1,6 @@
 ## Etapp 4
 1. Võrguühenduseta kasutatavus töötab
-2. AJAXi kasutus (natuke veel bugine)
+2. AJAXi kasutus (sisse logituna töötab)
 
 ## Etapp 3
 1. Google maps
